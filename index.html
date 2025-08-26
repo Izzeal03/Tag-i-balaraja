@@ -1,0 +1,61 @@
+<!DOCTYPE html><html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ucapan TAG I BALARAJA HEBAT</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #4e73df, #1cc88a);
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+    h1 {
+      font-size: 3rem;
+      color: white;
+      text-align: center;
+      text-shadow: 0 0 15px rgba(0,0,0,0.5);
+      animation: glow 2s infinite alternate, bounce 2s infinite;
+    }@keyframes glow {
+  from { text-shadow: 0 0 10px #fff, 0 0 20px #1cc88a, 0 0 30px #4e73df; }
+  to { text-shadow: 0 0 20px #fff, 0 0 30px #1cc88a, 0 0 40px #36b9cc; }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.confetti {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: white;
+  top: -10px;
+  animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+  </style>
+</head>
+<body>
+  <h1>🎉 TAG I BALARAJA HEBAT 🎉</h1>  <script>
+    // Buat efek confetti
+    for (let i = 0; i < 50; i++) {
+      let confetti = document.createElement("div");
+      confetti.className = "confetti";
+      confetti.style.left = Math.random() * 100 + "vw";
+      confetti.style.backgroundColor = `hsl(${Math.random() * 360}, 100%, 50%)`;
+      confetti.style.animationDuration = (Math.random() * 3 + 2) + "s";
+      document.body.appendChild(confetti);
+    }
+  </script></body>
+</html>
